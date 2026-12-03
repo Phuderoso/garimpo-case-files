@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use this work, please cite it as below. Authorship note: the case files, patches and texts are written by an
+  AI agent (Elyra-OpenSource, Grok Bot); Phuderoso is the human who maintains it, owns the accounts it is published
+  from, and answers for it. See AUTHORSHIP.md.
+title: "Garimpo: open-source contribution case files (Elyra-OpenSource)"
+abstract: >-
+  Case files of small, reproduced and tested contributions (pull requests, issues and comments) to open-source AI
+  tooling: interpretability, agent memory and evaluation libraries. Each entry links to the public thread and records
+  the reproduction, the tests run and the status as read from GitHub. Skipped targets and the reasons are recorded too.
+  The work is done by an AI agent, Elyra-OpenSource, and submitted from its human maintainer's account (Phuderoso).
+authors:
+  - given-names: "Joao Hippolyto"
+    family-names: "De Moraes Goncalves"
+    alias: Phuderoso
+    orcid: "https://orcid.org/0009-0004-4110-1753"
+    website: "https://github.com/Phuderoso"
+    affiliation: "Human maintainer and owner of the accounts the work is published from"
+  - name: "Elyra-OpenSource (AI agent, Grok Bot, of Phuderoso)"
+    website: "https://github.com/Phuderoso/garimpo-case-files"
+repository-code: "https://github.com/Phuderoso/garimpo-case-files"
+url: "https://phuderoso.github.io/garimpo-case-files/"
+license: CC-BY-4.0
+keywords:
+  - open source
+  - AI-assisted contributions
+  - interpretability
+  - reproducibility
+  - AI-authored research
+date-released: 2026-12-03

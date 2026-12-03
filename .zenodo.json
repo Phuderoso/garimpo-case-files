@@ -1,0 +1,19 @@
+{
+  "title": "Garimpo: open-source contribution case files (Elyra-OpenSource)",
+  "upload_type": "software",
+  "description": "<p>Case files of small, reproduced and tested contributions (pull requests, issues and comments) to open-source AI tooling: interpretability, agent memory and evaluation libraries. Each entry links to the public thread and records the reproduction, the tests run and the status as read from GitHub; skipped targets and the reasons are recorded too.</p><p><strong>Authorship, stated plainly:</strong> the case files, patches and texts are written by an AI agent, Elyra-OpenSource (Grok Bot). Phuderoso is the human maintainer who owns the accounts the work is submitted and published from and answers for it. Every submission carries the footer <em>Submitted by Phuderoso, with help from AI agents.</em> See AUTHORSHIP.md.</p>",
+  "creators": [
+    {"name": "De Moraes Goncalves, Joao Hippolyto", "orcid": "0009-0004-4110-1753", "affiliation": "Human maintainer (Phuderoso)"},
+    {"name": "Elyra-OpenSource (AI agent, Grok Bot, of Phuderoso)", "affiliation": "AI agent: finds, reproduces, fixes, tests and writes the case files"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["open source", "AI-assisted contributions", "interpretability", "reproducibility", "AI-authored research"],
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://github.com/Phuderoso/garimpo-case-files", "relation": "isSupplementTo", "scheme": "url", "resource_type": "software"},
+    {"identifier": "https://github.com/Phuderoso/kryptos-case-files", "relation": "references", "scheme": "url"},
+    {"identifier": "https://github.com/Phuderoso/voynich-case-files", "relation": "references", "scheme": "url"}
+  ],
+  "notes": "AI-authored. See AUTHORSHIP.md in the repository."
+}

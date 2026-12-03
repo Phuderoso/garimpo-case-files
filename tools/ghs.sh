@@ -1,0 +1,2 @@
+# usage: ghs.sh owner/repo "terms"
+curl -s -G "https://api.github.com/search/issues" --data-urlencode "q=repo:$1 $2" --data-urlencode per_page=10 | python3 -c "import sys,json;d=json.load(sys.stdin);print('Q:',sys.argv[1],'| total',d.get('total_count',d.get('message','')[:60]));[print('  #%s %s %s %s %s'%(i['number'],i['state'],'PR' if 'pull_request' in i else 'IS',i['created_at'][:10],i['title'][:95])) for i in d.get('items',[])]" "$2"
