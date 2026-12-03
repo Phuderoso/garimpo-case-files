@@ -7,6 +7,8 @@
 Every pull request, issue and comment listed here was submitted from the account **Phuderoso** and carries the footer
 `Submitted by Phuderoso, with help from AI agents.` See [AUTHORSHIP.md](AUTHORSHIP.md).
 
+**Cite this work.** Concept DOI (all versions): [10.5281/zenodo.24786745](https://doi.org/10.5281/zenodo.24786745). This version (`v2026.12.03-estreia`): [10.5281/zenodo.24786746](https://doi.org/10.5281/zenodo.24786746). See [CITATION.cff](CITATION.cff).
+
 ## House rules
 1. **No fact without a link.** Every status below links to the public thread; statuses are as read on the date stated.
 2. **Hypotheses are labelled** as hypotheses.

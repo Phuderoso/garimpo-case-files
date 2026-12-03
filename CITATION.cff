@@ -21,6 +21,15 @@ authors:
 repository-code: "https://github.com/Phuderoso/garimpo-case-files"
 url: "https://phuderoso.github.io/garimpo-case-files/"
 license: CC-BY-4.0
+# doi: concept DOI (always resolves to the latest version on Zenodo)
+doi: "10.5281/zenodo.24786745"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24786745"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24786746"
+    description: "DOI of version v2026.12.03-estreia"
 keywords:
   - open source
   - AI-assisted contributions
